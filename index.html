@@ -3,31 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f5f9ff">
-  <meta name="description" content="和小狐狸一起飞过五座小岛。用键盘或触屏学英语、拼音、数学、汉字和打字，收集飞行明信片，离线也能玩。">
+  <meta name="theme-color" content="#0e193c">
+  <meta name="description" content="给第一次用键盘的小朋友。用两个键点亮八盏航标灯，送小鲸鱼回家。免注册，可离线。">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="小小探索家 · 云海飞行记">
-  <meta property="og:description" content="点击光环、操纵飞机，在五段航程中发现学习的乐趣。">
-  <meta property="og:image" content="https://windylcx.github.io/little-explorers-web/sky/hero.webp">
-  <link rel="icon" href="/little-explorers-web/sky/fox-192.png" type="image/png">
-  <link rel="apple-touch-icon" href="/little-explorers-web/sky/fox-192.png">
-  <title>小小探索家 · 云海飞行记</title>
-  <script type="module" crossorigin src="/little-explorers-web/assets/index-BAHcq46S.js"></script>
-  <link rel="stylesheet" crossorigin href="/little-explorers-web/assets/index-BInJGwqf.css">
+  <meta property="og:title" content="小小探索家 · 送小鲸鱼回家">
+  <meta property="og:description" content="从 F 和 J 的小凸点开始，不赶时间。键盘和屏幕分开记录。">
+  <meta property="og:image" content="https://windylcx.github.io/little-explorers-web/sky/homeward.png">
+  <link rel="icon" href="/little-explorers-web/sky/whale-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="/little-explorers-web/sky/whale-192.png">
+  <title>小小探索家 · 送小鲸鱼回家</title>
+  <script type="module" crossorigin src="/little-explorers-web/assets/index-BowmC1oq.js"></script>
+  <link rel="stylesheet" crossorigin href="/little-explorers-web/assets/index-DiI4bamt.css">
 <link rel="manifest" href="/little-explorers-web/manifest.webmanifest"></head>
 <body>
   <header class="site-head">
     <div class="mast">
       <a class="brand" href="#home" aria-label="小小探索家首页">
-        <svg width="56" height="52" viewBox="0 0 60 54" aria-hidden="true">
-          <g transform="rotate(38 29 26)" stroke="#124973" stroke-width="2.6" stroke-linejoin="round">
-            <path fill="#ffc42f" d="M24 15Q24 3 30 3T36 15L55 25Q58 27 56 32L35 29 33 40 40 45 40 49 30 47 20 49 20 45 27 40 25 29 4 32Q2 27 5 25Z"/>
-            <path d="M26 16Q30 13 34 16L33 20H27Z" fill="#e2f8ff" stroke-width="1.8"/>
-            <path d="M24 11Q25 3 30 3T36 11Z" fill="#ff6531"/>
-          </g>
-          <path fill="none" stroke="#3c9bea" stroke-width="3" stroke-linecap="round" d="m4 41 7-5M11 47l8-6M23 47l3-2"/>
-          <path fill="#ff9a22" d="m13 1 2.3 5.6L21 9l-5.7 2L13 17l-2.2-6L5 9l5.8-2.4z"/>
-        </svg>
+        <span class="whale" aria-hidden="true"></span>
         <span>小小探索家</span>
       </a>
       <nav aria-label="主导航">
@@ -39,19 +31,20 @@
         <a href="#report" data-page="report"><i data-icon="report"></i>报告</a>
       </nav>
       <div class="controls">
-        <a class="pitch-link" href="#pitch" aria-label="产品路演"><i data-icon="presentation"></i>路演</a>
-        <button id="demo-toggle" aria-label="切换路演示例" aria-pressed="false" title="切换路演示例"><i data-icon="demo"></i>示例</button>
-        <button id="sound-toggle" aria-label="关闭声音" title="朗读声音"><i data-icon="sound"></i></button>
-        <button id="profile-button" aria-label="修改昵称" title="我的昵称"><img src="/little-explorers-web/sky/pilot.webp" alt="" width="42" height="42"><span id="profile-name">小小探索家</span></button>
+        <button id="sound-toggle" aria-label="关闭声音" title="游戏音效和朗读"><i data-icon="sound"></i></button>
+        <button id="profile-button" aria-label="修改昵称" title="我的昵称"><i data-icon="user"></i><span id="profile-name">小小探索家</span></button>
       </div>
     </div>
   </header>
   <div id="demo-banner" class="demo-banner" hidden>路演示例中 · 本次练习不会写入真实记录。<a href="#pitch">返回路演</a></div>
   <main id="app" tabindex="-1"></main>
-  <footer class="footer"><span>小小探索家 · Little Explorers</span><button id="privacy-link">离线使用与隐私</button></footer>
+  <footer class="footer"><span>小小探索家</span>
+        <a class="pitch-link" href="#pitch" aria-label="作品展示">作品展示</a>
+        <button id="demo-toggle" aria-label="切换路演示例" aria-pressed="false" title="切换路演示例">试用示例</button>
+<button id="privacy-link">离线使用与隐私</button></footer>
   <div id="toast" role="status" class="toast" hidden></div>
   <dialog id="profile-dialog" aria-labelledby="welcome"><form id="profile-form">
-    <img src="/little-explorers-web/sky/pilot.webp" alt="" width="74" height="74">
+    <span class="whale" aria-hidden="true"></span>
     <h2 id="welcome">怎么称呼你？</h2><p>取个喜欢的昵称就好，不用填写真实姓名。</p>
     <label for="name-input">探索家昵称</label><input id="name-input" maxlength="12" required placeholder="例如：小满" autocomplete="off">
     <div class="dialog-actions"><button type="button" class="quiet" id="close-profile">取消</button><button class="primary">保存昵称</button></div>
